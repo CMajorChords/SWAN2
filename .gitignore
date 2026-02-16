@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+*.egg
+.DS_Store
+
+# Large binary files (to be tracked with Git LFS)
+*.nc
+*.ckpt
