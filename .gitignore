@@ -7,6 +7,3 @@ build/
 *.egg
 .DS_Store
 
-# Large binary files (to be tracked with Git LFS)
-*.nc
-*.ckpt
